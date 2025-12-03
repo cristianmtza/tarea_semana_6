@@ -1,0 +1,1 @@
+# El método especial __init__ es el constructor de una clase en Python.
